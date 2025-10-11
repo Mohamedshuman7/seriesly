@@ -1,0 +1,112 @@
+.card {
+  background-color: #1f1f1f;
+  color: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+  transition: transform 0.2s ease-in-out;
+  display: flex;
+  flex-direction: column;
+  width: 100%; /* Ensures it scales within the grid item */
+  max-width: 200px; /* Optional max width */
+}
+
+.card:hover {
+  transform: scale(1.03);
+}
+
+.card img {
+  width: 100%;
+  height: 300px; /* Set a consistent height */
+  object-fit: cover; /* Ensures image fills the box without stretching */
+  display: block;
+}
+
+.card-content {
+  padding: 0.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.card-title {
+  font-size: 1rem;
+  font-weight: 600;
+  margin: 0;
+  line-height: 1.2;
+}
+
+.card-info {
+  font-size: 0.875rem;
+  color: #ccc;
+}
+
+.addButton {
+  background-color: #00bcd4;
+  border: none;
+  border-radius: 50%;
+  color: white;
+  font-size: 1.2rem;
+  width: 28px;
+  height: 28px;
+  cursor: pointer;
+  margin-top: 0.5rem;
+  transition: background-color 0.2s ease;
+}
+
+.addButton:hover {
+  background-color: #0097a7;
+}
+
+.cardButton {
+  margin-top: 0.5rem;
+  padding: 0.4rem 0.6rem;
+  font-size: 0.9rem;
+  background-color: #00bcd4;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.cardButton:hover {
+  background-color: #0097a7;
+}
+
+.cardActions {
+  margin-top: 0.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.addBtn,
+.removeBtn {
+  padding: 0.3rem 0.6rem;
+  font-size: 0.85rem;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  color: white;
+  background-color: #00bcd4;
+  transition: background-color 0.2s ease;
+}
+
+.addBtn:hover {
+  background-color: #0097a7;
+}
+
+.removeBtn {
+  background-color: #d32f2f;
+}
+
+.removeBtn:hover {
+  background-color: #b71c1c;
+}
+
+.inWatchlist {
+  font-size: 0.85rem;
+  color: #00e676;
+  font-weight: 600;
+}

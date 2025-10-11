@@ -1,0 +1,54 @@
+.Show_list {
+  padding: 2rem;
+  margin-bottom: 2rem;
+  background-color: #1a1a1a;
+  border-radius: 8px;
+}
+
+.show_list_header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-bottom: 1rem;
+}
+
+.show_list_heading {
+  font-size: 1.8rem;
+  color: #ffffff;
+  margin: 0;
+}
+
+.show_list_fs {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+  margin-top: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.show_sorting {
+  padding: 0.5rem;
+  background-color: #2a2a2a;
+  color: #fff;
+  border: 1px solid #444;
+  border-radius: 4px;
+  font-size: 0.9rem;
+}
+
+.show_sorting:focus {
+  outline: none;
+  border-color: #00bcd4;
+}
+
+.show_cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 1.5rem;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1rem;
+}
