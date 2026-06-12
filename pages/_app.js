@@ -1,5 +1,6 @@
 // pages/_app.js
 import { SessionProvider } from "next-auth/react";
+import "../styles/globals.css";
 import "../styles/App.css";
 import Navbar from "../components/navbar/Navbar";
 
